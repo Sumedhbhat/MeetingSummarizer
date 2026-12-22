@@ -30,4 +30,4 @@ typing-extensions==4.16.0
 urllib3==2.8.0
 whisper @ git+https://github.com/openai/whisper.git@02aa851a4910201f0db56960064d7e121a01002c
 wincertstore==0.2
-zipp==3.10.0
+zipp==3.19.1
