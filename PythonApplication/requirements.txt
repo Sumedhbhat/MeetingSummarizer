@@ -38,7 +38,7 @@ Pillow==13.0.0
 propcache==0.5.4
 PyAutoGUI==0.9.53
 pycparser==2.21
-pydantic==1.10.7
+pydantic==1.10.13
 PyGetWindow==0.0.9
 PyMsgBox==1.0.9
 pyperclip==1.8.2
