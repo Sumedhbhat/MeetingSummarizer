@@ -11,7 +11,7 @@ regex==2026.9.29
 requests==2.34.2
 tokenizers==0.22.2
 torch==2.13.0
-tqdm==4.64.1
+tqdm==4.66.3
 transformers==5.10.1
 typing-extensions==4.16.0
 urllib3==2.8.0
